@@ -1,0 +1,29 @@
+   Size | Distribution |  Algorithm |    Seconds
+--------------------------------------------------
+   1000 |       sorted |   Heapsort |   0.002336
+   1000 |       sorted |  Quicksort |   0.000626
+   1000 |       sorted | Merge Sort |   0.000865
+   1000 |      reverse |   Heapsort |   0.001840
+   1000 |      reverse |  Quicksort |   0.000602
+   1000 |      reverse | Merge Sort |   0.000764
+   1000 |       random |   Heapsort |   0.002470
+   1000 |       random |  Quicksort |   0.000962
+   1000 |       random | Merge Sort |   0.001128
+   5000 |       sorted |   Heapsort |   0.013801
+   5000 |       sorted |  Quicksort |   0.003667
+   5000 |       sorted | Merge Sort |   0.004210
+   5000 |      reverse |   Heapsort |   0.012283
+   5000 |      reverse |  Quicksort |   0.003534
+   5000 |      reverse | Merge Sort |   0.004479
+   5000 |       random |   Heapsort |   0.013072
+   5000 |       random |  Quicksort |   0.005369
+   5000 |       random | Merge Sort |   0.006707
+  10000 |       sorted |   Heapsort |   0.029556
+  10000 |       sorted |  Quicksort |   0.007786
+  10000 |       sorted | Merge Sort |   0.009164
+  10000 |      reverse |   Heapsort |   0.026370
+  10000 |      reverse |  Quicksort |   0.008277
+  10000 |      reverse | Merge Sort |   0.009410
+  10000 |       random |   Heapsort |   0.029388
+  10000 |       random |  Quicksort |   0.011307
+  10000 |       random | Merge Sort |   0.014794
